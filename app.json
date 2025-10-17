@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "royinvoice",
+    "name": "ROYINVOICE",
     "slug": "royinvoice",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "858120ca-331a-4adb-af79-5f8393393fda"
+      }
+    },
+    "owner": "engoktex"
   }
 }
